@@ -4,42 +4,342 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Tanysa Bobechko Portfolio</title>
+    <title>Tanysa Bobechko | Portfolio</title>
+    <meta name="description" content="Portfolio of Tanysa Bobechko, Software Engineering student at Western University.">
+    <script>document.documentElement.classList.add('js');</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <script> src="script.js" </script>
+    <script src="script.js" defer></script>
 </head>
 
 <body>
-    <ul>
-        <li><a class="active" href="#home">Home</a></li>
-        <li><a href="Experience.html">Experience</a></li>
-        <li><a href="About.html">About</a></li>
-        <li><a href="Contact.html">Contact</a></li>
-    </ul>
-
-    <h1 class="reveal">TANYSA BOBECHKO</h1>
-
-    <img src="Screenshot 2024-09-08 160440.png" class="profile-img reveal" style="animation-delay: 0.2s;">
-
-    <div class="para reveal" style="animation-delay: 0.4s;">
-        <h3>Welcome</h3>
-        <p>Explore the sections above to learn more about my work.</p>
-        
-        <h3>Key Skills</h3>
-        <p>Programming Languages: Java, Javascript, XML, HTML, CSS, C, C#, and Python</p>
-        <p>Software Tools: Unity, IntelliJ, React, JavaFX, Scene Builder, Visual Studio, and Git/Github</p>
-        <p>Database Management: SQL, WSL2, PuTTY, Node.js, Angular, Amazon AWS</p>
-        <p>Interpersonal Skills: Great communication, organization skills, and learning adaptability </p>
-        
-        <a href="https://drive.google.com/file/d/1r1QPJazi4lnVDS3shONVKLxaUixq1HLP/view?usp=sharing" download>Download Resume</a>
+    <!-- Animated gradient background -->
+    <div class="bg" aria-hidden="true">
+        <span class="blob b1"></span>
+        <span class="blob b2"></span>
+        <span class="blob b3"></span>
+        <span class="blob b4"></span>
+        <span class="grain"></span>
     </div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <header class="nav" id="nav">
+        <a href="#home" class="logo" aria-label="Tanysa Bobechko, home">TB<span>.</span></a>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+            <span></span><span></span><span></span>
+        </button>
+        <nav id="nav-links" class="nav-links">
+            <a href="#home" class="active">Home</a>
+            <a href="#experience">Experience</a>
+            <a href="#skills">Skills</a>
+            <a href="#about">About</a>
+            <a href="#contact" class="nav-cta">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HOME -->
+        <section id="home" class="hero container">
+            <div class="hero-text">
+                <p class="pill reveal">Software Engineering &middot; Western University</p>
+                <h1 class="reveal" style="--d:.1s">Tanysa<br><span class="grad-text">Bobechko</span></h1>
+                <p class="lead reveal" style="--d:.2s">
+                    I build games, web apps and automation systems, and I teach computer science and math on the side.
+                    Explore my work below.
+                </p>
+                <div class="hero-actions reveal" style="--d:.3s">
+                    <a href="#experience" class="btn btn-primary magnetic">View my experience</a>
+                    <a href="https://drive.google.com/file/d/1r1QPJazi4lnVDS3shONVKLxaUixq1HLP/view?usp=sharing"
+                        class="btn btn-ghost magnetic" target="_blank" rel="noopener">Download resume</a>
+                </div>
+            </div>
+
+            <div class="hero-visual reveal" style="--d:.25s">
+                <div class="avatar tilt" data-tilt-max="12">
+                    <div class="avatar-ring"></div>
+                    <div class="avatar-inner">
+                        <span class="initials">TB</span>
+                        <img src="Screenshot%202024-09-08%20160440.png" alt="Portrait of Tanysa Bobechko"
+                            onerror="this.remove()">
+                    </div>
+                </div>
+            </div>
+
+            <a href="#experience" class="scroll-cue" aria-label="Scroll to experience"><span></span></a>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section id="experience" class="section container">
+            <header class="section-head reveal">
+                <p class="eyebrow">Where I've worked</p>
+                <h2>Experience</h2>
+            </header>
+
+            <div class="timeline">
+                <article class="t-item reveal">
+                    <div class="card tilt">
+                        <div class="card-head">
+                            <div>
+                                <h3>Software Engineering Intern</h3>
+                                <p class="org">Trackunit</p>
+                            </div>
+                            <span class="date">May 2026 &ndash; Aug 2027</span>
+                        </div>
+                        <ul class="bullets">
+                            <li>Provisioned and reprovisioned IoT and telematics devices, tracked ESN, equipment and
+                                installation IDs, and handled equipment sharing, transfers and OEM verification.</li>
+                            <li>Wrote SQL and Databricks queries to audit installation logs and fleet metadata and to
+                                investigate activation and deactivation anomalies.</li>
+                            <li>Automated bulk updates, transfers and group management with parameterized API requests
+                                and Postman runners driven by CSV inputs.</li>
+                            <li>Submitted merge requests for data warehouse scripts and IoT package and Modbus
+                                configuration updates.</li>
+                        </ul>
+                        <p class="label">Tools &amp; Platforms</p>
+                        <div class="chips">
+                            <span>ONEi3</span><span>Trackunit Manager</span><span>Kibana</span><span>Databricks</span><span>AWS</span><span>Postman</span><span>SQL</span><span>Excel</span><span>Git / GitLab</span><span>Jira</span><span>VS Code</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="t-item reveal">
+                    <div class="card tilt">
+                        <div class="card-head">
+                            <div>
+                                <h3>Engineering Tutor</h3>
+                                <p class="org">My Learning Space AI</p>
+                            </div>
+                            <span class="date">Present</span>
+                        </div>
+                        <ul class="bullets">
+                            <li>Taught computer science and mathematical courses, hosted review sessions and prepared
+                                client-specific teaching content catered to their needs.</li>
+                            <li>Tracked clients' educational progress and satisfaction and contributed to their progress
+                                reports.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="t-item reveal">
+                    <div class="card tilt">
+                        <div class="card-head">
+                            <div>
+                                <h3>Programming Instructor</h3>
+                                <p class="org">Real Programming 4 Kids</p>
+                            </div>
+                            <span class="date">2025</span>
+                        </div>
+                        <p class="card-intro">Conducted video lessons with multiple students, teaching:</p>
+                        <ul class="bullets">
+                            <li>Game development through Processing and Unity</li>
+                            <li>High-level languages such as Python, Java, and C#</li>
+                            <li>Math skills from grade 9 to 12 levels</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="t-item reveal">
+                    <div class="card tilt">
+                        <div class="card-head">
+                            <div>
+                                <h3>Software Controls Engineering Co-op</h3>
+                                <p class="org">Eclipse Automation</p>
+                            </div>
+                            <span class="date">2024</span>
+                        </div>
+                        <ul class="bullets">
+                            <li>Programmed in RAPID on Robot Studio, PLC on Siemens TIA Portal, and Cognex Insight
+                                Explorer.</li>
+                            <li>Jogged machine tools, welding and machine cutting jobs.</li>
+                            <li>Completed proof-of-concept findings documents and presented to clients.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="t-item reveal">
+                    <div class="card tilt">
+                        <div class="card-head">
+                            <div>
+                                <h3>Camp Counselor</h3>
+                                <p class="org">The Country Day School</p>
+                            </div>
+                            <span class="date">2023</span>
+                        </div>
+                        <p>Supervised and ran games with kids aged 6&ndash;8. Handled emergency response and medication
+                            supervision.</p>
+                    </div>
+                </article>
+
+                <article class="t-item reveal">
+                    <div class="card tilt">
+                        <div class="card-head">
+                            <div>
+                                <h3>Event Volunteer</h3>
+                                <p class="org">5K Foam Fest &amp; SuperPower 5K</p>
+                            </div>
+                            <span class="date">2022</span>
+                        </div>
+                        <p>Managed ticket registration for hundreds of participants, supervised trail courses, and
+                            managed logistics for gear and water stations.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="section container">
+            <header class="section-head reveal">
+                <p class="eyebrow">What I work with</p>
+                <h2>Key Skills</h2>
+            </header>
+
+            <div class="skills-grid">
+                <div class="card tilt reveal" data-tilt-max="9">
+                    <div class="icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" /></svg>
+                    </div>
+                    <h3>Programming Languages</h3>
+                    <div class="chips">
+                        <span>Java</span><span>JavaScript</span><span>XML</span><span>HTML</span><span>CSS</span><span>C</span><span>C#</span><span>Python</span>
+                    </div>
+                </div>
+
+                <div class="card tilt reveal" style="--d:.1s" data-tilt-max="9">
+                    <div class="icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.7 2.7-2.3-.7-.7-2.3z" /></svg>
+                    </div>
+                    <h3>Software Tools</h3>
+                    <div class="chips">
+                        <span>Unity</span><span>IntelliJ</span><span>React</span><span>JavaFX</span><span>Scene Builder</span><span>Visual Studio</span><span>Git / GitHub</span>
+                    </div>
+                </div>
+
+                <div class="card tilt reveal" style="--d:.2s" data-tilt-max="9">
+                    <div class="icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3" /><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6" /></svg>
+                    </div>
+                    <h3>Database Management</h3>
+                    <div class="chips">
+                        <span>SQL</span><span>WSL2</span><span>PuTTY</span><span>Node.js</span><span>Angular</span><span>Amazon AWS</span>
+                    </div>
+                </div>
+
+                <div class="card tilt reveal" style="--d:.3s" data-tilt-max="9">
+                    <div class="icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5" /><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6M16 4.7a3.5 3.5 0 0 1 0 6.6M18 14.4c2.2.7 3.5 2.6 3.5 5.6" /></svg>
+                    </div>
+                    <h3>Interpersonal Skills</h3>
+                    <div class="chips">
+                        <span>Great communication</span><span>Organization</span><span>Learning adaptability</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT / EDUCATION -->
+        <section id="about" class="section container">
+            <header class="section-head reveal">
+                <p class="eyebrow">My background</p>
+                <h2>Education</h2>
+            </header>
+
+            <div class="edu-grid">
+                <div class="card tilt reveal edu-main" data-tilt-max="4">
+                    <div class="card-head">
+                        <div>
+                            <h3>Software Engineering</h3>
+                            <p class="org">Western University</p>
+                        </div>
+                        <span class="date">2023 &ndash; 2027</span>
+                    </div>
+
+                    <p class="label">Key Projects</p>
+                    <div class="chips">
+                        <span>SQL Database Interface</span>
+                        <span>React Student Portal (AWS)</span>
+                        <span>Interactive Butterfly Web (AWS)</span>
+                        <span>3D RPG Video Game (Unity)</span>
+                        <span>Java Game Suite</span>
+                    </div>
+
+                    <p class="label">Coursework</p>
+                    <div class="course-grid">
+                        <div>Networking &amp; Protocols</div>
+                        <div>Database Systems</div>
+                        <div>Operating Systems</div>
+                        <div>Web Technologies</div>
+                        <div>Software Design</div>
+                        <div>HCI Design</div>
+                        <div>Quantum Computation</div>
+                        <div>Microprocessors</div>
+                    </div>
+                </div>
+
+                <div class="card tilt reveal edu-side" style="--d:.15s" data-tilt-max="7">
+                    <div class="card-head">
+                        <div>
+                            <h3>The Country Day School</h3>
+                            <p class="org">High School Diploma</p>
+                        </div>
+                        <span class="date">2023</span>
+                    </div>
+                    <p>Honours Roll Distinction &amp; recipient of the Portrait of a Graduate, Head of School, and Board
+                        of Directors Awards.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="section container">
+            <header class="section-head reveal">
+                <p class="eyebrow">Let's talk</p>
+                <h2>Contact</h2>
+            </header>
+
+            <div class="contact-grid">
+                <div class="contact-links reveal">
+                    <a class="link-tile magnetic" href="mailto:tanysa9bobech@gmail.com">
+                        <span class="tile-label">Email</span>
+                        <span class="tile-value">tanysa9bobech@gmail.com</span>
+                    </a>
+                    <a class="link-tile magnetic" href="https://www.linkedin.com/in/tanysa-bobechko-b98b1b307"
+                        target="_blank" rel="noopener">
+                        <span class="tile-label">LinkedIn</span>
+                        <span class="tile-value">tanysa-bobechko</span>
+                    </a>
+                    <a class="link-tile magnetic" href="https://github.com/TanysaB" target="_blank" rel="noopener">
+                        <span class="tile-label">GitHub (School)</span>
+                        <span class="tile-value">github.com/TanysaB</span>
+                    </a>
+                    <a class="link-tile magnetic" href="https://github.com/TanysaBob" target="_blank" rel="noopener">
+                        <span class="tile-label">GitHub (Personal)</span>
+                        <span class="tile-value">github.com/TanysaBob</span>
+                    </a>
+                </div>
+
+                <form class="card contact-form reveal" style="--d:.15s" id="contact-form">
+                    <h3>Say hello</h3>
+                    <p class="form-note">This opens your email app with the message ready to send.</p>
+                    <label>Your name
+                        <input type="text" name="name" required autocomplete="name" placeholder="Jane Doe">
+                    </label>
+                    <label>Message
+                        <textarea name="message" rows="4" required placeholder="Hi Tanysa, I'd love to chat about..."></textarea>
+                    </label>
+                    <button type="submit" class="btn btn-primary magnetic">Compose email</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer container">
+        <p>&copy; <span id="year">2026</span> Tanysa Bobechko</p>
+        <a href="#home" class="to-top">Back to top &uarr;</a>
+    </footer>
 </body>
 
-    
-</div>
-
 </html>
-
-
-
-
